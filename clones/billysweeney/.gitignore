@@ -1,0 +1,9 @@
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+
+# Third-party assets (licensed font, photos, work collage) are downloaded
+# from the source site by scripts/download-assets.mjs and never committed.
+public/sites/billysweeney/
